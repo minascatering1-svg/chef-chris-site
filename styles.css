@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact &amp; Booking | Private Chef Naples FL &mdash; Chef Chris</title>
+<meta name="description" content="Request a private chef date in Naples, Marco Island or Bonita Springs. Reply within 24 to 48 hours. Pricing from $65 to $275 per guest depending on service." />
+<meta property="og:title" content="Contact &amp; Booking | Private Chef Naples FL &mdash; Chef Chris" />
+<meta property="og:description" content="Request a private chef date in Naples, Marco Island or Bonita Springs. Reply within 24 to 48 hours. Pricing from $65 to $275 per guest depending on service." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">Chef Chris<span>Naples, Florida</span></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <div class="has-drop">
+        <button class="drop-toggle" aria-expanded="false">Bookings
+          <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="dropdown">
+          <a href="bookings.html#dropoff"><span class="dt">Drop-Off Catering</span><span class="dd">Food delivered, no staff &middot; from $65/guest</span></a>
+          <a href="bookings.html#cocktail"><span class="dt">Cocktail Reception</span><span class="dd">Passed canap&eacute;s with service staff &middot; from $95/guest</span></a>
+          <a href="bookings.html#private"><span class="dt">Private Chef Dining</span><span class="dd">Plated multi-course at home &middot; from $175/guest</span></a>
+          <a href="bookings.html#vacation"><span class="dt">In-Home &amp; Vacation Dining</span><span class="dd">Breakfast, lunch or dinner &middot; from $75/guest</span></a>
+          <a href="bookings.html#lomo"><span class="dt star">&#9733; Lomo al Trapo Experience</span><span class="dd">Signature fire dinner, carved live &middot; from $195/guest</span></a>
+        </div>
+      </div>
+      <a href="experiences.html">Experiences</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="journal.html">Journal</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a class="nav-cta" href="contact.html#inquire">Request a Date</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero hero-page">
+  <div class="wrap hero-inner">
+    <span class="pagemark" aria-hidden="true">06</span>
+    <div class="hero-split">
+      <div>
+        <span class="label">Contact</span>
+        <h1>Let's plan your table.</h1>
+      </div>
+      <div class="hero-side">
+        <p class="hero-lede">Tell Chris about the evening. Every inquiry gets a reply within 24 to 48 hours, and a phone call before anything is booked.</p>
+        <ul class="hero-facts"><li><span>Reply time</span><strong>24 &ndash; 48 hrs</strong></li><li><span>Minimum</span><strong>10 guests</strong></li><li><span>Deposit</span><strong>50%</strong></li><li><span>Lead time</span><strong>3 weeks</strong></li></ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="inquire">
+  <div class="wrap split">
+    <div class="sticky-head">
+      <span class="label">Booking Inquiry</span>
+      <h2 class="big">Request a date.</h2>
+      <p class="lede">If your date is already committed, Chris will tell you plainly rather than leave you
+        waiting. Peak dates book six to eight weeks out.</p>
+      <div class="terms">
+        <div><span>Drop-off catering</span><strong>from $65</strong></div>
+        <div><span>In-home &amp; vacation</span><strong>from $75</strong></div>
+        <div><span>Cocktail reception</span><strong>from $95</strong></div>
+        <div><span>Private chef dining</span><strong>from $175</strong></div>
+        <div><span>Lomo al Trapo</span><strong>from $195</strong></div>
+        <div><span>Premium tier</span><strong>$275</strong></div>
+        <div class="total"><span>Plus service charge</span><strong>20%</strong></div>
+      </div>
+    </div>
+
+    <form data-demo="Thank you &mdash; this is a design demo, so nothing was sent. Connect the form to Chris's email or booking system before launch." novalidate>
+      <div class="hp"><label>Leave blank<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="field"><label for="name">Name</label><input id="name" name="name" required placeholder="Your name"></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div>
+      <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="(239) 000-0000"></div>
+      <div class="field"><label for="date">Preferred date</label><input id="date" name="date" type="date"></div>
+      <div class="field"><label for="service">Service</label>
+        <select id="service" name="service">
+          <option>Private Chef Dining Experience</option>
+          <option>Lomo al Trapo Experience</option>
+          <option>Cocktail Reception Catering</option>
+          <option>In-Home and Vacation Dining</option>
+          <option>Drop-Off Catering</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="field"><label for="guests">Guests</label><input id="guests" name="guests" type="number" min="10" max="30" placeholder="12"></div>
+      <div class="field full"><label for="area">Neighborhood</label>
+        <select id="area" name="area">
+          <option>Port Royal</option><option>Old Naples</option><option>Aqualane Shores</option>
+          <option>Park Shore / Moorings</option><option>Pelican Bay / Bay Colony</option>
+          <option>Grey Oaks / Quail West</option><option>Marco Island</option>
+          <option>Bonita Springs / Estero</option><option>Elsewhere</option>
+        </select>
+      </div>
+      <div class="field full"><label for="details">Anything Chris should know</label>
+        <textarea id="details" name="details" placeholder="The occasion, allergies and dietary needs, wine you'd like to build around, how the kitchen is laid out, whether you'd like to eat outside."></textarea>
+      </div>
+      <div class="choice">
+        <p>Photography preference</p>
+        <label class="opt"><input type="radio" name="photo" checked> <span>I approve photography for marketing &mdash; guests will be asked on the night, and no one is ever tagged or identified.</span></label>
+        <label class="opt"><input type="radio" name="photo"> <span>I prefer a private, no-photo experience &mdash; nothing is photographed at all.</span></label>
+      </div>
+      <button class="submit" type="submit">Send inquiry</button>
+      <p class="note">Demo form &mdash; connect to Formspree, Netlify Forms, or a booking CRM before launch.</p>
+    </form>
+  </div>
+</section>
+
+<section class="on-dark" id="experience">
+  <div class="wrap split">
+    <div class="sticky-head">
+      <span class="label">Share Your Experience</span>
+      <h2 class="big">Already had a dinner with Chris?</h2>
+      <p class="lede">Send feedback, a suggestion, or a request for something to be added next season. This
+        goes straight to Chris and stays private.</p>
+      <p class="lede" style="font-size:14px">Want to post publicly instead? Use the
+        <a class="ul" href="reviews.html">reviews page</a>.</p>
+    </div>
+    <form data-demo="Thank you &mdash; this is a design demo, so nothing was sent. Connect the form before launch." novalidate>
+      <div class="hp"><label>Leave blank<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="field"><label for="cname">Name</label><input id="cname" name="name" placeholder="Your name"></div>
+      <div class="field"><label for="cemail">Email</label><input id="cemail" name="email" type="email" placeholder="you@example.com"></div>
+      <div class="field full"><label for="ctype">This is</label>
+        <select id="ctype" name="type">
+          <option>Feedback on an evening</option><option>A suggestion for a future menu</option>
+          <option>A request for a new experience</option><option>A general message</option>
+        </select>
+      </div>
+      <div class="field full"><label for="cmsg">Your message</label><textarea id="cmsg" name="message"></textarea></div>
+      <button class="submit" type="submit">Send message</button>
+      <p class="note">Private. Never published without your permission.</p>
+    </form>
+  </div>
+</section>
+
+<section class="on-deep">
+  <div class="wrap split-even">
+    <div>
+      <span class="label">Where Chris Cooks</span>
+      <h2 class="mid">Naples, and the coast on either side of it.</h2>
+      <p class="lede">Travel within 20 miles is included. Beyond that, it's quoted with the menu. Estate kitchens and yacht galleys welcome.</p>
+    </div>
+    <div class="hoods">
+      <span>Port Royal</span><span>Old Naples</span><span>Aqualane Shores</span>
+      <span>Coquina Sands</span><span>Moorings</span><span>Park Shore</span>
+      <span>Pelican Bay</span><span>Bay Colony</span><span>Grey Oaks</span>
+      <span>Quail West</span><span>Marco Island</span><span>Bonita Bay</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="foot-brand">Chef Chris</div>
+        <p>Private dining, catering, and fire-cooked experiences across Naples, Marco Island and Bonita Springs.</p>
+      </div>
+      <div>
+        <h4>Bookings</h4>
+        <ul>
+          <li><a href="bookings.html#dropoff">Drop-Off Catering</a></li>
+          <li><a href="bookings.html#cocktail">Cocktail Reception</a></li>
+          <li><a href="bookings.html#private">Private Chef Dining</a></li>
+          <li><a href="bookings.html#vacation">In-Home &amp; Vacation Dining</a></li>
+          <li><a href="bookings.html#lomo">Lomo al Trapo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More</h4>
+        <ul>
+          <li><a href="experiences.html">Experiences</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="journal.html">Journal</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>&copy; <span data-year></span> Chef Chris. All rights reserved.</span>
+      <span>Naples, Florida &middot; Licensed &amp; insured</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
